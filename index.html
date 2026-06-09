@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My E-Commerce Store</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Laptop">
+        <h2>Laptop</h2>
+        <p>₹50,000</p>
+        <button onclick="addToCart('Laptop',50000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Mobile">
+        <h2>Smart Phone</h2>
+        <p>₹20,000</p>
+        <button onclick="addToCart('Smart Phone',20000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Headphones">
+        <h2>Headphones</h2>
+        <p>₹2,000</p>
+        <button onclick="addToCart('Headphones',2000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Smart Watch">
+        <h2>Smart Watch</h2>
+        <p>₹5,000</p>
+        <button onclick="addToCart('Smart Watch',5000)">Add to Cart</button>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
